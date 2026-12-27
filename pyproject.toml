@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mitnc-runtime"
+version = "0.1.0"
+description = "Local-first sovereign Agent Runtime & Process Entropy (mitnc trace) ledger with surgical No-Claude policy enforcement."
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+mitnc-runtime = "mitnc_runtime.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["mitnc_runtime*"]
